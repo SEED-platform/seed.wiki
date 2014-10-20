@@ -26,7 +26,7 @@ _This is not an official roadmap at this point, but some informal ideas for impr
 * Data cleansing
   * Implement LBNL code for data cleansing from Building Performance Database
 * Basic reporting features
-  * Basic diagnostic information about buildings -- outliers 
+  * Basic diagnostic information about buildings -- outliers, incompatible values between data fields, etc.
   * Calculate EUI, record by record, plus for whole database
   * Summary statistics -- floor area, 
 * Dashboard
