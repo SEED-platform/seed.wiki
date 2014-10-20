@@ -2,7 +2,7 @@
 Information for Contributors
 - [Overview](https://github.com/SEED-platform/seed/wiki/Overview)
 - [Coding standards](https://github.com/SEED-platform/seed/wiki/Coding-Standards)
-- Documentation style guide
+- Documentation guide
 
 [Installation](https://github.com/SEED-platform/seed/wiki/Installation)
 
