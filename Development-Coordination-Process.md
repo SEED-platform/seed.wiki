@@ -42,5 +42,5 @@ Tags can be used to indicate the current working version of the code.
 **Repository fork (clone of SEED code)**  
 Used by independent developers for their own versions of SEED and for plug-ins/features that will be part of the official SEED code. Stand-alone stable versions of SEED repository. 
 
-**Pull-requests** are confirmed by the repository owner and should be tested first at seed-test (or the seed developer) version before being merged with the official public version. 
-https://guides.github.com/activities/forking/#making-a-pull-request
+**Pull-requests** are confirmed by the repository owner and should be tested first at seed-test (or the seed developer) version before being merged with the official public version.  
+<https://guides.github.com/activities/forking/#making-a-pull-request>
