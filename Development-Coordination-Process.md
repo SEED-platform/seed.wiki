@@ -8,7 +8,7 @@ This is a proposed workflow for fixing issues and adding features to SEED.
  2. Change code and push changes to branch
  2. Test on individual development environment
  2. For large or long-running changes, periodically merge master down to branch and re-test.
-1. Issue pull request to test repository
+1. Issue pull request to SEED repository
  2. Develop acceptance tests
  2. Start review process to accept the branch into the main code
       3. Unit tests (included in code) if possible (some issues will be easier to do than others)
