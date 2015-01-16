@@ -24,21 +24,10 @@ This is a proposed workflow for fixing issues and adding features to SEED.
           + PyDocs for Readthedocs
  2. Comments on pull request 
  2. Review process concludes
+1. Accept pull-request 
 1. Merge code into **"master"** branch in seed repository
- 2. Accept pull-request 
- 2. Continuous Integration testing
  
 
-
 *************************************************
-
-**Repository branch (inside SEED code)**  
-Used by internal SEED developers making direct changes to seed and seed-test, especially for a major issues. A branch is made from the master and named after the issue being resolved (e.g. “FixforMissingBuildingRecords”). A pull-request is made after testing the issue fix.
-
-Tags can be used to indicate the current working version of the code. 
-
-**Repository fork (clone of SEED code)**  
-Used by independent developers for their own versions of SEED and for plug-ins/features that will be part of the official SEED code. Stand-alone stable versions of SEED repository. 
-
-**Pull-requests** are confirmed by the repository owner and should be tested first at seed-test (or the seed developer) version before being merged with the official public version.  
+**Pull-requests** are confirmed by the repository owner and should be tested first in the developer version of SEED before being merged with the official public version.  
 <https://guides.github.com/activities/forking/#making-a-pull-request>
