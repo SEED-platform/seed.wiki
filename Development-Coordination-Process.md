@@ -2,11 +2,12 @@ This is a proposed workflow for fixing issues and adding features to SEED.
 
 1. Use Github Issue Tracker to report the bug or request a new feature. Include as much detail as possible and screencaps, if it helps. 
 1. Assign Issues to Developers
-1. Developer can either make a branch from the main code base or fork the SEED code.   
+1. Make a branch off of the **"master"** from the main code base or fork the SEED code to a new repository.   
 [Difference betwen branches and forks](https://confluence.atlassian.com/display/BITBUCKET/Branch+or+fork+your+repository)
  2. Make a branch in individual dev environment 
  2. Change code and push changes to branch
  2. Test on individual development environment
+ 2. For large or long-running changes, periodically merge master down to branch and re-test.
 1. Issue pull request to test repository
  2. Develop acceptance tests
  2. Start review process to accept the branch into the main code
@@ -23,14 +24,11 @@ This is a proposed workflow for fixing issues and adding features to SEED.
           + PyDocs for Readthedocs
  2. Comments on pull request 
  2. Review process concludes
-1. Merge into test repository
+1. Merge code into **"master"** branch in seed repository
  2. Accept pull-request 
  2. Continuous Integration testing
-    + happens at commit
-    + testing whole stack
-    + Travis CI (SaaS offering)
-    + Jenkins 
-1. Merge code into main public repository
+ 
+
 
 *************************************************
 
