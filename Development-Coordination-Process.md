@@ -1,7 +1,7 @@
 This is a proposed workflow for fixing issues and adding features to SEED.
 
 1. Use Github Issue Tracker to report the bug or request a new feature. Include as much detail as possible and screencaps, if it helps. 
-1. QA manager assigns issues to Developers.
+1. QA Lead assigns issues to Developers.
 1. Make a branch off of the **"master"** from the main code base or fork the SEED code to a new repository.   
 [Difference betwen branches and forks](https://confluence.atlassian.com/display/BITBUCKET/Branch+or+fork+your+repository)
 
@@ -28,7 +28,7 @@ This is a proposed workflow for fixing issues and adding features to SEED.
 1. Push the updated **"master"** branch to the production environment (seed.lbl.gov).
 1. Repository manager closes the pull-request.
 1. Test the updated code in the **production** server.
-1. QA manager closes the issue thread. 
+1. QA Lead closes the issue thread. 
 
 *************************************************
 **Pull-requests** are confirmed by the repository owner and should be tested first in the developer version of SEED before being merged with the official public version.  
