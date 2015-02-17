@@ -1,17 +1,17 @@
 This is a proposed workflow for fixing issues and adding features to SEED.
 
-1. Use Github Issue Tracker to report the bug or request a new feature. Include as much detail as possible and screencaps, if it helps. 
+1. Collaborators of SEED use Github Issue Tracker to report the bug or request a new feature. Include as much detail as possible and screencaps, if it helps. 
 1. QA Lead assigns issues to Developers.
-1. Make a branch off of the **"master"** from the main code base or fork the SEED code to a new repository.   
+1. Assigned developers make a branch off of the **"master"** from the main code base or fork the SEED code to a new repository.   
 [Difference betwen branches and forks](https://confluence.atlassian.com/display/BITBUCKET/Branch+or+fork+your+repository)
 
  2. Make a branch in individual dev environment with a descriptive name.
  2. Change code and push changes to branch.
  2. Test on individual development environment.
  2. For large or long-running changes, periodically merge master down to branch and re-test.
-1. Issue pull request to SEED repository.
+1. Developers, with finished bug fixes or new features, issue pull request to SEED repository.
 1. Repository manager merges the developer branches into a **"testing <version>"** branch and pushes the code into the testing environment (seedtest.lbl.gov). 
-1. Start review process to accept the branch into the main code.
+1. QA Lead and additional internal SEED developers start review process to accept the branch into the main code.
   2. Develop acceptance tests.
   2. Unit tests (included in code) if possible (some issues will be easier to do than others).
   2. UI testing
@@ -24,10 +24,10 @@ This is a proposed workflow for fixing issues and adding features to SEED.
      + In code
      + PyDocs for Readthedocs
  2. Comments on pull request. 
-1. Accept pull-request. Merge code into **"master"** branch in seed repository.
-1. Push the updated **"master"** branch to the production environment (seed.lbl.gov).
+1. Repository manager accepts pull-request. The code is merged into **"master"** branch in seed repository.
+1. SEED server owner pushes the updated **"master"** branch to the production environment (seed.lbl.gov).
 1. Repository manager closes the pull-request.
-1. Test the updated code in the **production** server.
+1. QA Lead and additional internal SEED developers test the updated code in the **production** server.
 1. QA Lead closes the issue thread. 
 
 *************************************************
