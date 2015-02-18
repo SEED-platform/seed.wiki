@@ -4,7 +4,7 @@ When a data set (CSV, Spreadsheet) is uploaded to the Web API, it is stored as a
 The backend worker processes 
 
 ## Web API 
-1 create_dataset
-1 save_raw_data
-1 get_column_mapping_suggestions
+* create_dataset
+* save_raw_data
+* get_column_mapping_suggestions
 
