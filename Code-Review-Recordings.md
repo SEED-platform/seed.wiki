@@ -2,4 +2,4 @@ We are creating a series of webinar recordings of different aspects of the SEED 
 
 Here are links to these recordings -- we will be continually adding new recordings over time. 
 
-* [API Scripts for testing](http://cc.readytalk.com/play?id=mkdd2)
+* [SEED API Testing](http://cc.readytalk.com/play?id=mkdd2)
