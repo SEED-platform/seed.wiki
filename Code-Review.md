@@ -5,7 +5,7 @@ In general, documentation is in the docs folder of the repository
 
 In addition, there are a few links to documentation here, that at some point will probably be added to the repository docs folder
 
-* [Matching Algorithm](xx)
+* [Matching Algorithm](https://github.com/SEED-platform/seed/wiki/SEED-Matching)
 
 ### Webinar Recordings
 We are creating a series of webinar recordings of different aspects of the SEED repository to help get new developers up to speed on the code. 
