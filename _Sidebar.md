@@ -10,6 +10,6 @@ Information for Contributors
 - [Installation](https://github.com/SEED-platform/seed/wiki/Installation)
 - [Installation on OSX](https://github.com/SEED-platform/seed/wiki/Development-version-of-SEED-on-a-Mac-OSX)
 
-[Code Review](https://github.com/SEED-platform/seed/wiki/Code-Review-Recordings)
+[Code Review](https://github.com/SEED-platform/seed/wiki/Code-Review)
 
 [Development roadmap](https://github.com/SEED-platform/seed/wiki/Development-Roadmap)
