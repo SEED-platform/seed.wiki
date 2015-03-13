@@ -13,3 +13,4 @@ We are creating a series of webinar recordings of different aspects of the SEED 
 Here are links to these recordings -- we will be continually adding new recordings over time. 
 
 * [SEED API Testing](http://cc.readytalk.com/play?id=mkdd2)
+* [Data Import Walkthrough] (http://cc.readytalk.com/play?id=8jyt8x)
