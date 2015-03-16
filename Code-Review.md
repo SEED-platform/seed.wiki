@@ -12,6 +12,7 @@ We are creating a series of webinar recordings of different aspects of the SEED 
 
 Here are links to these recordings -- we will be continually adding new recordings over time. 
 
+* [UI Program Demo] (http://cc.readytalk.com/play?id=ejqsra)
 * [UI Overview] (http://cc.readytalk.com/play?id=6hq228)
 * [Data Import Walkthrough] (http://cc.readytalk.com/play?id=8jyt8x)
 * [SEED API Testing](http://cc.readytalk.com/play?id=mkdd2)
