@@ -10,8 +10,8 @@ Information for Contributors
 - [Installation](https://github.com/SEED-platform/seed/wiki/Installation)
 - [Installation on OSX](https://github.com/SEED-platform/seed/wiki/Development-version-of-SEED-on-a-Mac-OSX)
 
-- [Mapping](../SEED-Mapping)
-- [Matching](../SEED-Matching)
+- [Mapping](SEED-Mapping)
+- [Matching](SEED-Matching)
 
 [Code Review](https://github.com/SEED-platform/seed/wiki/Code-Review)
 
