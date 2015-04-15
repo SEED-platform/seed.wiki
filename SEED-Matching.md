@@ -25,6 +25,12 @@ The design intention of the fuzzy logic approach was that it would allow matchin
 Unmatched building string ID = "1817 2595 spruce st"	
 Canonical string ID= "3000417 1421 spruce st"
 
+## Address Normalization
+4/15/2015
 
+We have deleted the fuzzy matching that happened after the ID matching. We have implemented an address normalization algorithm. After normalizing the address for the building record and the imported data, the program does an exact match on address.
+
+We are using the following Python library for the address normalization:
+https://pypi.python.org/pypi/street-address/0.2.1
 
 
