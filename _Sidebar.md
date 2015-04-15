@@ -16,11 +16,3 @@ Information for Contributors
 [Code Review](https://github.com/SEED-platform/seed/wiki/Code-Review)
 
 [Development roadmap](https://github.com/SEED-platform/seed/wiki/Development-Roadmap)
-
-Address Normalization
-4/15/2015
-
-We have deleted the fuzzy matching that happened after the ID matching. We have implemented an address normalization algorithm. After normalizing the address for the building record and the imported data, the program does an exact match on address.
-
-We are using the following Python library for the address normalization:
-https://pypi.python.org/pypi/street-address/0.2.1
