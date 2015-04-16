@@ -2,7 +2,7 @@ This is a proposed workflow for fixing issues and adding features to SEED.
 
 1. Collaborators of SEED use Github Issue Tracker to report the bug or request a new feature. Include as much detail as possible and screencaps, if it helps. 
 1. QA Lead assigns issues to Developers.
-1. Assigned developers make a branch off of the **"master"** from the main code base or fork the SEED code to a new repository.   
+1. Assigned developers make a branch off of the **"develop"** from the main code base or fork the SEED code to a new repository.   
 [Difference between branches and forks](https://confluence.atlassian.com/display/BITBUCKET/Branch+or+fork+your+repository)
 
  2. Make a branch in individual dev environment with a descriptive name.
