@@ -9,7 +9,7 @@ This is a proposed workflow for fixing issues and adding features to SEED.
  2. Change code and push changes to branch.
  2. Test on individual development environment.
  2. For large or long-running changes, periodically merge master down to branch and re-test available unit tests.
-1. Developers, with finished bug fixes or new features, issue pull request to SEED repository.
+1. Developers, with finished bug fixes or new features, issue pull request to SEED repository against the <b>master</b> branch.
 1. Repository manager merges the developer branches into **"develop"** branch and pushes the code into the [testing environment](https://seedtest.lbl.gov/). 
 1. QA Lead and additional internal SEED developers start review process to accept the branch into the main code.
   2. Develop acceptance tests.
