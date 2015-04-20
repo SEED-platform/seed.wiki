@@ -23,7 +23,7 @@ This is a proposed workflow for fixing issues and adding features to SEED.
   2. Make sure changes are well documented.
      + In code
      + PyDocs for [Readthedocs](http://seed-core.readthedocs.org/en/latest/)
- 2. Comments on pull request. 
+ 2. Comments on pull request. The pull request should document the progress of the fix. Any comments by reviewers should ideally go here, even though they could go in the issue itself. The recommended action is to reference the issue by adding <b>'#&lt;ISSUE ID&gt;'</b> in your comments.
 1. QA Lead tags the pull-request with **"Ready for Production"** tag.
 1. Repository manager accepts pull-request. The fix/feature is merged into **"master"** branch in seed repository.
 1. SEED server owner pushes the updated **"master"** branch to the [production environment](https://seedtest.lbl.gov/).
