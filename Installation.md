@@ -1,4 +1,6 @@
-The SEED Platform™ is a web application developed using the Django Python (V1.6) web framework. The only database currently supported is PostgreSQL. Two installation types are currently supported.  
+The SEED Platform™ is a server-based web application designed for end-user access through a web browser. SEED Platform was developed using the Django Python (V1.6) web framework and requires a relational database and several other services (listed below). The only database currently supported is PostgreSQL. SEED Platform is not a desktop-based application that can be installed by the end-user; see the SEED Platform [technical support site](http://seedinfo.lbl.gov) for information about options to access SEED Platform as an end-user.
+
+Two installation types are currently supported.  
 
 _Local server or development environment_: an Ubuntu 14.04 workstation or server is suggested, using PostgreSQL for database and Redis for cache functions.  Details are outlined in the [SEED documentation](https://github.com/SEED-platform/seed/blob/master/docs/source/LINUX.setup.rst).
 
