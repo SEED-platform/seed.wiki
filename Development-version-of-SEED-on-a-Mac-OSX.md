@@ -110,9 +110,9 @@ First, install [npm](https://www.npmjs.com/) if you haven't already. You can do 
 
 ## Configure Django and its back-end DBs
 
-In the `BE/settings` directory, there must be a file called `local_untracked.py` that sets up databases and a number of other things. To create and edit this file, start by copying over the template
+In the `config/settings` directory, there must be a file called `local_untracked.py` that sets up databases and a number of other things. To create and edit this file, start by copying over the template
 
-    cd BE/settings
+    cd config/settings
     cp local_untracked.py.dist local_untracked.py
 
 ### Edit `local_untracked.py`
@@ -150,7 +150,7 @@ For Redis, edit the `CACHES` and `BROKER_URL` values to look like this:
 
 Change back to the root of the repository. Now run the migration script to set up the database tables
 
-    export DJANGO_SETTINGS_MODULE=BE.settings.dev
+    export DJANGO_SETTINGS_MODULE=config.settings.dev
     ./manage.py syncdb --migrate
     
 ### Create Django admin user
@@ -192,7 +192,7 @@ a helper package called `bower`.
 
 You should put the following statement in ~/.bashrc or add it to the virtualenv post-activation script (e.g., in `~/.virtualenvs/seed/bin/postactivate`).
 
-    export DJANGO_SETTINGS_MODULE=BE.settings.dev
+    export DJANGO_SETTINGS_MODULE=config.settings.dev
 
 The combination of Redis, Celery, and Django have been encapsulated in a 
 single shell script, which examines existing processes and doesn't start
