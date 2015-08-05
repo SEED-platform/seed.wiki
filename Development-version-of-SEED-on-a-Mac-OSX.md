@@ -63,8 +63,8 @@ Switch to postgres user
       
 Configure PostgreSQL. Replace 'seeddb', 'seeduser' with desired db/user. By default use password `seedpass` when prompted
 
-    createdb seeddb
     createuser -P seeduser
+    psql -c 'CREATE DATABASE "seeddb" WITH OWNER = "seeduser";'
     psql -c 'GRANT ALL PRIVILEGES ON DATABASE "seeddb" TO seeduser;'
     psql -c 'ALTER USER seeduser CREATEDB;'
     psql -c 'ALTER USER seeduser CREATEROLE;'
