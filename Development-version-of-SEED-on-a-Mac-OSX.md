@@ -14,8 +14,9 @@ These instructions assume you have/use [Macports](https://www.macports.org/). Th
 * [virtualenv](https://virtualenv.pypa.io/en/latest/) and [virtualenvwrapper](https://virtualenvwrapper.readthedocs.org/en/latest/).
     * Although you _could_ install Python packages globally, this is the easiest way to install Python packages. Setting these up first will help avoid polluting your base Python installation and make it much easier to switch between different versions of the code.
 
-        pip install virtualenv
-        pip install virtualenvwrapper
+        `pip install virtualenv`
+
+        `pip install virtualenvwrapper`
 
     * Follow instructions on [virtualenvwrapper](https://virtualenvwrapper.readthedocs.org/en/latest/) to setup your environment.
     * Once you have these installed, creating and entering a new virtualenv called "``seed``" for SEED development is as easy as:
