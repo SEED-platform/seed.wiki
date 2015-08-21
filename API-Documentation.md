@@ -1,4 +1,4 @@
 Current API documentation can be found here:
 
-[API_endpoints.pdf](https://github.com/SEED-platform/seed/blob/master/howto/API_endpoints.pdf)
+[API_endpoints.pdf](https://drive.google.com/file/d/0B3fTKpZ9Dx7LZDNLNVpoSTdMbnc/view?usp=sharing)
 
