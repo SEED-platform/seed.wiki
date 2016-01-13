@@ -8,7 +8,7 @@ Questions and discussion about the code are handled on the [seed-platform-dev](h
 
 You may also want to join the [seed-platform-users](https://groups.google.com/forum/?hl=en#!forum/seed-platform-users) google group, which is a forum for users of SEED-platform to ask questions and get support, as well as a place for general announcements about the project.
 
-**Software Contributor Approval Process**
+**Software Contributor Approval Process**  
 To be approved as a SEED-Platform Affiliate, software contributors must follow this process:
 * Fork the SEED-Platform Source Code
 * Create a feature branch in the local repository
