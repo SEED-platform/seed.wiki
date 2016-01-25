@@ -1,8 +1,23 @@
-## Docker 
+# Docker 
 
 [Install Docker](https://docs.docker.com/installation/)
-**Note, if you are installing on VirtualBox, you will need to setup nat port forwarding for port 8000**
-``` VBoxManage controlvm boot2docker-vm natpf1 "8000,tcp,0.0.0.0,8000,,8000" ```
+[Install Docker-Machine](https://docs.docker.com/machine/install-machine/)
+[Install Docker-Compose]()
+
+## Create Docker-Machine Image
+The command below will create a 100GB volume for development. This is a very large volume and can be adjusted. Make sure to create a volume greate than 30GB.
+
+```
+docker-machine create --virtualbox-disk-size 100000 -d virtualbox dev
+
+```
+
+## Start Docker-Machine Image
+
+```
+docker-machine start dev  # in not already running
+eval $(docker-machine env dev)
+```
 
 #### Build the seed platform image ####
 ```
