@@ -13,7 +13,7 @@ docker-machine create --virtualbox-disk-size 100000 -d virtualbox dev
 
 ## Start Docker-Machine Image
 ```
-docker-machine start dev  # in not already running
+docker-machine start dev  # if not already running
 eval $(docker-machine env dev)
 ```
 
