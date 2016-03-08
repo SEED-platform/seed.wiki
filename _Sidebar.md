@@ -9,8 +9,6 @@
 * Deployment
   * [Installation](https://github.com/SEED-platform/seed/wiki/Installation)
 * [Development Setup](https://github.com/SEED-platform/seed/wiki/Development-Setup)
-  * [Mac OSX](https://github.com/SEED-platform/seed/wiki/Development-version-of-SEED-on-a-Mac-OSX)
-  * [Docker](https://github.com/SEED-platform/seed/wiki/Development-version-of-SEED-on-a-Docker)
 * Development Process
   * [Code Review](https://github.com/SEED-platform/seed/wiki/Code-Review)
   * [Development roadmap](https://github.com/SEED-platform/seed/wiki/Development-Roadmap)
