@@ -2,9 +2,9 @@ The SEED Platform™ is a server-based web application designed for end-user acc
 
 Two installation types are currently supported.  
 
-_Local server or development environment_: an Ubuntu 14.04 workstation or server is suggested, using PostgreSQL for database and Redis for cache functions.  Details are outlined in the [SEED documentation](https://github.com/SEED-platform/seed/blob/master/docs/source/LINUX.setup.rst).
+_Local server or development environment_: an Ubuntu 14.04 workstation or server is suggested, using PostgreSQL for database and Redis for cache functions.  Details are outlined in the [SEED documentation](https://github.com/SEED-platform/seed/blob/master/docs/source/linux.rst).
 
-_Production_: [Amazon AWS](https://github.com/SEED-platform/seed/blob/master/docs/source/AWS.setup.rst) is currently the only cloud provider for which SEED has been configured and tested.
+_Production_: [Amazon AWS](https://github.com/SEED-platform/seed/blob/master/docs/source/aws.rst) is currently the only cloud provider for which SEED has been configured and tested.
 SEED is configured "out of the box" to use the following AWS services:
 * EC2 (web/application server with Ubuntu Linux operating system)
 * RDS (relational database with PostgreSQL)
