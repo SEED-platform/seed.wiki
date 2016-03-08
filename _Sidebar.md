@@ -8,7 +8,7 @@
   * [Database Schema](https://github.com/SEED-platform/seed/wiki/Database-Schema)  
 * Deployment
   * [Installation](https://github.com/SEED-platform/seed/wiki/Installation)
-* Developer Installation
+* [Development Setup](https://github.com/SEED-platform/seed/wiki/Development-Setup)
   * [Mac OSX](https://github.com/SEED-platform/seed/wiki/Development-version-of-SEED-on-a-Mac-OSX)
   * [Docker](https://github.com/SEED-platform/seed/wiki/Development-version-of-SEED-on-a-Docker)
 * Development Process
