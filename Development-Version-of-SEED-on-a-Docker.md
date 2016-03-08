@@ -1,1 +1,0 @@
-**Moved to http://seed-platform.readthedocs.org/en/477-cleanup-documentation/setup_docker.html**
