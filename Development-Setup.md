@@ -1,1 +1,2 @@
-asdf
+* [Installation on OSX](https://github.com/SEED-platform/seed/blob/master/docs/source/setup_osx.rst)
+* [Installation on Docker](https://github.com/SEED-platform/seed/blob/master/docs/source/setup_docker.rst)
