@@ -8,7 +8,9 @@
   * [Database Schema](https://github.com/SEED-platform/seed/wiki/Database-Schema)  
 * Deployment
   * [Installation](https://github.com/SEED-platform/seed/wiki/Installation)
-* [Development Setup](https://github.com/SEED-platform/seed/wiki/Development-Setup)
+* Development
+  * [General Notes](https://github.com/SEED-platform/seed/blob/develop/docs/source/developer_resources.rst)
+  * [Development Setup](https://github.com/SEED-platform/seed/wiki/Development-Setup)
 * Development Process
   * [Code Review](https://github.com/SEED-platform/seed/wiki/Code-Review)
   * [Development roadmap](https://github.com/SEED-platform/seed/wiki/Development-Roadmap)
