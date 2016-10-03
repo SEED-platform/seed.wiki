@@ -11,7 +11,6 @@
   * [Development Setup](https://github.com/SEED-platform/seed/wiki/Development-Setup)
 * Development Process
   * [Code Review](https://github.com/SEED-platform/seed/wiki/Code-Review)
-  * [Development roadmap](https://github.com/SEED-platform/seed/wiki/Development-Roadmap)
 * General 
   * [Mapping](SEED-Mapping)
   * [Matching](SEED-Matching)
