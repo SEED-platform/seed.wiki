@@ -1,1 +1,1 @@
-SEED is brought to you by: [U.S. DOE](http://www.energy.gov) & [Berkeley Lab–LBNL](http://www.lbl.gov)
+SEED is brought to you by: [U.S. DOE](http://www.energy.gov) & [Berkeley Lab–LBNL](http://www.lbl.gov) & [National Renewable Energy Laboratory](http://nrel.gov)
